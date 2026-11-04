@@ -25,7 +25,7 @@ main:
   - title: "WB-WAM: Heterogeneous Body–Hand Pre-training for Humanoid Loco-Manipulation"
     authors: Chuan Qin*, Shaoting Zhu*, Siyuan Luo, <strong>Siqiao Huang</strong>, Hongyu Zhao, Shanaka Baduge, Hang Zhao‡
     conference_short: ArXiv
-    conference: ArXiv preprint, 2026.
+    conference: ArXiv preprint, 2026. TAG@CoRL 2026 <span style="color:#e74d3c"><b>(Oral)</b></span>.
     page: https://wb-wam.github.io/
     pdf: https://arxiv.org/pdf/2609.34199
     arxiv: https://arxiv.org/abs/2609.34199
@@ -36,7 +36,7 @@ main:
   - title: "OpenWAM: An Open, Modular Exploration Towards Systematic World–Action Model Pretraining"
     authors: Yuran Wang*†, <strong>Siqiao Huang</strong>*†, Mingleyang Li*, Chenhao Zhang*, Jiaqi Liang*, ..., Xiaowei Chi, Guanqi He, Shanghang Zhang, Hao Dong, Lin Shao‡, Hang Zhao‡
     conference_short: ArXiv
-    conference: ArXiv preprint, 2026.
+    conference: ArXiv preprint, 2026. TAG@CoRL 2026 <span style="color:#e74d3c"><b>(Best Paper)</b></span>.
     page: https://openwam-official.github.io/
     pdf: https://arxiv.org/pdf/2609.07398
     arxiv: https://arxiv.org/abs/2609.07398
@@ -58,7 +58,7 @@ main:
   - title: "OMG: Omni-Modal Motion Generation for Generalist Humanoid Control"
     authors: <strong>Siqiao Huang</strong>*, Kun-Ying Lee*, Dongming Qiao*, Guanqi He*, Zhenyu Wang, Yitang Li, Shaoting Zhu, Hang Zhao‡
     conference_short: ArXiv
-    conference: Arxiv Preprint, 2026. <br><span style="color:#e74d3c"><b>ExWBC @ RSS 2026 Oral, RoboData @ RSS 2026 Spotlight</b></span>.
+    conference: Arxiv Preprint, 2026. <br>ExWBC@RSS 2026 <span style="color:#e74d3c"><b>(Oral)</b></span>, RoboData@RSS 2026 <span style="color:#e74d3c"><b>(Spotlight)</b></span>.
     page: https://tsinghua-mars-lab.github.io/OMG/
     pdf: https://arxiv.org/pdf/2606.10340
     arxiv: https://arxiv.org/abs/2606.10340
@@ -97,6 +97,15 @@ main:
     code: https://github.com/Imbernoulli/MLS-Bench
     huggingface: https://huggingface.co/papers/2605.08678
     selected: true
+  - title: "Compression Forcing: Hierarchical History Tokenization Enables Flexible World Models"
+    authors: <strong>Siqiao Huang</strong>*†, Partha Kaushik*, Michael Chen*, Hengkai Pan*, Kaiwen Geng*, Omar Chehab, Fernando Moreno-Pino, Max Simchowitz
+    conference_short: ArXiv
+    conference: ArXiv preprint, 2026.
+    pdf: https://arxiv.org/pdf/2611.04028
+    arxiv: https://arxiv.org/abs/2611.04028
+    bibtex: ./assets/bib/compression_forcing.txt
+    image: ./assets/img/compression_forcing.png
+    selected: false
   - title: "Vid2World: Crafting Video Diffusion Models to Interactive World Models"
     authors: <strong>Siqiao Huang</strong>*, Jialong Wu*, Qixing Zhou, Shangchen Miao, Mingsheng Long‡
     conference_short: ICLR
