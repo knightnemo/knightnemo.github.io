@@ -1,14 +1,17 @@
 {% assign link = include.link %}
 {% assign title_link = link.arxiv | default: link.cvf | default: link.page | default: link.pdf %}
+{% assign teaser = link.video | default: link.image %}
 
 <li>
 <div class="pub-row{% if include.highlight_selected and link.selected %} pub-row-selected{% endif %}">
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
-    {% if link.image %}
+    {% if link.video %}
+    <video src="{{ link.video }}" poster="{{ link.image }}" class="teaser" aria-label="{{ link.video_label | default: link.title | escape }}" controls muted loop playsinline preload="none"></video>
+    {% elsif link.image %}
     <img src="{{ link.image }}" class="teaser img-fluid z-depth-1" alt="{{ link.title }} teaser" style="width=100;height=40%">
-    {% if link.conference_short %}
-    <abbr class="badge">{{ link.conference_short }}</abbr>
     {% endif %}
+    {% if teaser and link.conference_short %}
+    <abbr class="badge">{{ link.conference_short }}</abbr>
     {% endif %}
   </div>
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">

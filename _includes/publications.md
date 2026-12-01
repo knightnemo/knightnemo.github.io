@@ -30,3 +30,5 @@
 </div>
 
 </div>
+
+<script src="{{ '/assets/js/publication-videos.js' | relative_url }}" defer></script>

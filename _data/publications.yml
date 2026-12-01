@@ -1,4 +1,16 @@
 main:
+  - title: "DexMimicAnything: Learning Generalizable In-Hand Manipulation Skills from Human Demonstrations"
+    authors: Han Yang*, Jielin Wu*†, Liang Heng*, Xiangrui Jiang, <strong>Siqiao Huang</strong>, Yide Liu, Guanqi He, Xiaohan Liu
+    conference_short: ArXiv
+    conference: ArXiv preprint, 2026.
+    page: https://dexmimicanything.github.io/
+    pdf: https://arxiv.org/pdf/2611.39288
+    arxiv: https://arxiv.org/abs/2611.39288
+    bibtex: ./assets/bib/dexmimicanything.txt
+    image: ./assets/img/dexmimicanything.webp
+    video: ./assets/img/dexmimicanything.mp4
+    video_label: A robot hand uses a hammer to drive a nail.
+    selected: false
   - title: "Democratizing Robot-Use Agents: A Unified Harness with Open Models"
     authors: Jiarui Yuan*, Yuxin Zuo*†, Xiaoyu Huang*†, Wenbo Zhang*, Kwanyoung Park*, ..., <strong>Siqiao Huang</strong>, ..., Pieter Abbeel, Ning Ding
     conference_short: ArXiv
