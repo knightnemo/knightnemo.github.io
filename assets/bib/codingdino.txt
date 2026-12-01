@@ -1,0 +1,9 @@
+@misc{yu2026codingdino,
+  title={{CodingDINO}: Learning to Represent What We See as Code with Agentic Reinforcement Learning},
+  author={Qize Yu and Hanzhen Zhang and Yue Chen and Jiarui Lu and Tianxing Chen and Siqiao Huang and Wenxuan Song and Minghua He and Yuran Wang and Junbo Niu and Zhengyu Jia and Zhihui Shang and Bowen Ping and Xianming Liu and Haoang Li and Ping Luo and Shuchang Zhou and Zijian Wang},
+  year={2026},
+  eprint={2611.40817},
+  archivePrefix={arXiv},
+  primaryClass={cs.CV},
+  url={https://arxiv.org/abs/2611.40817},
+}

@@ -11,6 +11,18 @@ main:
     video: ./assets/img/dexmimicanything.mp4
     video_label: A robot hand uses a hammer to drive a nail.
     selected: false
+  - title: "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning"
+    authors: Qize Yu*, Hanzhen Zhang*, Yue Chen*, Jiarui Lu*, Tianxing Chen, <strong>Siqiao Huang</strong>, ..., Ping Luo‡, Shuchang Zhou‡, Zijian Wang‡
+    conference_short: ArXiv
+    conference: ArXiv preprint, 2026.
+    page: https://skywalker-yqz.github.io/CodingDINO/
+    pdf: https://arxiv.org/pdf/2611.40817
+    arxiv: https://arxiv.org/abs/2611.40817
+    bibtex: ./assets/bib/codingdino.txt
+    image: ./assets/img/codingdino.webp
+    code: https://github.com/Skywalker-yqz/CodingDINO
+    huggingface: https://huggingface.co/Skywalker0410/CodingDINO
+    selected: false
   - title: "Democratizing Robot-Use Agents: A Unified Harness with Open Models"
     authors: Jiarui Yuan*, Yuxin Zuo*†, Xiaoyu Huang*†, Wenbo Zhang*, Kwanyoung Park*, ..., <strong>Siqiao Huang</strong>, ..., Pieter Abbeel, Ning Ding
     conference_short: ArXiv
