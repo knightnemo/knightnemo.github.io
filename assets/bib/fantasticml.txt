@@ -1,0 +1,21 @@
+@misc{lyu2026fantasticml,
+  title={Fantastic {ML} Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of {ML} Research},
+  author={Bohan Lyu and Hengyu Fu and Zhifei Li and Siqiao Huang and Jiaru Zhang and Fang Wu and
+    Wenduo Cheng and Wenkun He and Zichen Wang and Ji Xie and Shuaike Shen and Bingda Tang and
+    Qixin Xu and Haozhe Jiang and Zixuan Wang and Xingyu Dang and Jingxu Xie and Zhining Zhang and
+    Yucheng Yang and Haixu Wu and Kazusato Oko and Gan Luo and Ruogu Chen and Ming Liu and Jayden
+    Teoh and Kunjun Li and Zirui Wang and Zeyun Deng and Benhao Huang and Sumanth Varambally and
+    Salva Rühling Cachay and Kun Wang and Hantao Lou and Yihan Geng and Hermann Kumbong and
+    Yichuan Wang and Wenhao Chai and Xingyang Li and Runhan Huang and Xiangcheng Zhang and Yanay
+    Rosen and Xinyue Ai and Zeyuan Hu and Evan Trop and Fan Nie and Haotian Ye and Yiran Zhang and
+    Rushi Qiang and Yunjia He and Xinghan Li and Yuetai Li and Xinyang Han and Chengshuai Shi and
+    Yadi Cao and Ruqi Zhang and Ziran Wang and Chao Beyond Zhou and Rose Yu and Serina Chang and
+    Max Simchowitz and Louis-Philippe Morency and Jian Ma and Yilun Du and Kannan Ramchandran and
+    Trevor Darrell and Pieter Abbeel and Jason D. Lee and Jose Blanchet and Jure Leskovec and Ravi
+    Netravali and Tri Dao and Danqi Chen and Jiantao Jiao and Ion Stoica and Dawn Song},
+  year={2026},
+  eprint={2612.03329},
+  archivePrefix={arXiv},
+  primaryClass={cs.LG},
+  url={https://arxiv.org/abs/2612.03329},
+}

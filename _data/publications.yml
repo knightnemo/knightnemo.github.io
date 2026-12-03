@@ -1,4 +1,15 @@
 main:
+  - title: "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research"
+    authors: Bohan Lyu*, Hengyu Fu*, Zhifei Li*, <strong>Siqiao Huang</strong>*, Jiaru Zhang*, ..., Jiantao Jiao, Ion Stoica, Dawn Song
+    conference_short: ArXiv
+    conference: ArXiv preprint, 2026.
+    page: https://fantastic-ml.com/
+    pdf: https://arxiv.org/pdf/2612.03329
+    arxiv: https://arxiv.org/abs/2612.03329
+    bibtex: ./assets/bib/fantasticml.txt
+    image: ./assets/img/fantasticml.webp
+    code: https://github.com/imbernoulli/fantastic-ml
+    selected: false
   - title: "DexMimicAnything: Learning Generalizable In-Hand Manipulation Skills from Human Demonstrations"
     authors: Han Yang*, Jielin Wu*†, Liang Heng*, Xiangrui Jiang, <strong>Siqiao Huang</strong>, Yide Liu, Guanqi He, Xiaohan Liu
     conference_short: ArXiv
