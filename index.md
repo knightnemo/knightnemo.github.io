@@ -85,6 +85,10 @@ Currently, I am serving as a research intern at [<img class="inline-logo" src="/
 <div style="height: 0.5em;"></div>
 -->
 
+## SRI
+
+My SRI is 93. Test yours [here](https://step1-q925dx4-bpn76b63exgm.deno.dev/assessment)!
+
 ## Research Interests
 My research aims to develop **foundation models with intrinsic understandings of the physical world** and **apply them to enable general-purpose decision-making**. My research focuses on:
 
