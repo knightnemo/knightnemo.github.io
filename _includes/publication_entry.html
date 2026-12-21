@@ -8,7 +8,7 @@
     {% if link.video %}
     <video src="{{ link.video }}" poster="{{ link.image }}" class="teaser" aria-label="{{ link.video_label | default: link.title | escape }}" controls muted loop playsinline preload="none"></video>
     {% elsif link.image %}
-    <img src="{{ link.image }}" class="teaser img-fluid z-depth-1" alt="{{ link.title }} teaser" style="width=100;height=40%">
+    <img src="{{ link.image }}" class="teaser img-fluid z-depth-1" alt="{{ link.title }} teaser"{% if link.image_fit %} style="object-fit: {{ link.image_fit }};"{% endif %}>
     {% endif %}
     {% if teaser and link.conference_short %}
     <abbr class="badge">{{ link.conference_short }}</abbr>

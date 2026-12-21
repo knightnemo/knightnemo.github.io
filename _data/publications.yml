@@ -1,4 +1,14 @@
 main:
+  - title: "DS-GRPO: Noise-Space Adaptation of Diffusion Policies with Action-Space Verification"
+    authors: <strong>Siqiao Huang</strong>, Qingxin Wang, Wentao Zhang, Guanqi He, Guanchen Chu, Yulin Zhang, Hang Zhao‡
+    conference_short: ICLR
+    conference: ICLR 2027.
+    pdf: https://arxiv.org/pdf/2612.30695
+    arxiv: https://arxiv.org/abs/2612.30695
+    bibtex: ./assets/bib/ds_grpo.txt
+    image: ./assets/img/ds_grpo.webp
+    image_fit: contain
+    selected: true
   - title: "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research"
     authors: Bohan Lyu*, Hengyu Fu*, Zhifei Li*, <strong>Siqiao Huang</strong>*, Jiaru Zhang*, ..., Jiantao Jiao, Ion Stoica, Dawn Song
     conference_short: ArXiv
