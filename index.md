@@ -95,7 +95,7 @@ My research aims to develop **foundation models with intrinsic understandings of
   <span style="color: #777;">▸ <strong style="color: inherit;"><em>Related past work:</em></strong></span> [OpenWAM](https://arxiv.org/abs/2609.07398), [OMG](https://arxiv.org/abs/2606.10340), [GroundingPI](https://arxiv.org/abs/2609.39601), and [WB-WAM](https://arxiv.org/abs/2609.34199).
 
 - **Adaptation and Self-Improvement of Robot Policies:** I aspire to bake world understanding into policies through physical interaction, including DAgger, real-world RL, and simulation post-training. Besides learning from visual worlds (real, simulated, or learned), I am very intrigued by leveraging language-centric models for self-improvement in the physical world.<br>
-  <span style="color: #777;">▸ <strong style="color: inherit;"><em>Related past work:</em></strong></span> [MLS-Bench](https://arxiv.org/abs/2605.08678), [HarnessEval-W](https://arxiv.org/abs/2608.16859), and [SURGE](https://arxiv.org/abs/2502.11167).
+  <span style="color: #777;">▸ <strong style="color: inherit;"><em>Related past work:</em></strong></span> [DS-GRPO](https://arxiv.org/abs/2612.30695), [uni-robot-agent](https://arxiv.org/abs/2611.01560), [FantasticML](https://arxiv.org/abs/2612.03329), [MLS-Bench](https://arxiv.org/abs/2605.08678), [HarnessEval-W](https://arxiv.org/abs/2608.16859), and [SURGE](https://arxiv.org/abs/2502.11167).
 
 ## News
 - **[Dec. 2026]** 🎉 **3 papers** ([OpenWAM](https://openwam-official.github.io/), [GroundingPI](https://groundingpi.github.io/), [DS-GRPO](https://arxiv.org/abs/2612.30695)) accepted for **_ICLR 2027_**!
